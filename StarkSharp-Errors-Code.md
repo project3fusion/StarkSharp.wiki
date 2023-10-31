@@ -5,7 +5,7 @@ Error Code: E0035
 > Error Message: Error Message:Curl error 3: URL rejected: No host part in the URL | [Fix](https://github.com/project3fusion/StarkSharp/blob/main/StarkSharp/StarkSharp.Resources/Settings/Settings.cs#L4)
 
 Error Code: E0048
-> Error Message:`Malformed URL`
+> Error Message:`Malformed URL` | [Fix](https://github.com/project3fusion/StarkSharp/blob/main/StarkSharp/StarkSharp.Resources/Settings/Settings.cs#L4)
 
 
 Error Code: E0048
